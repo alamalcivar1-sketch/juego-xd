@@ -1,0 +1,53 @@
+05/12/2026 14:38:41.378 Log started.
+05/12/2026 14:38:41.378 Unprotecting memory region '.text': 0x00001000 (size: 0x00456000)
+05/12/2026 14:38:41.378 Unprotecting memory region '.rdata': 0x00458000 (size: 0x0004C000)
+05/12/2026 14:38:41.378 Unprotecting memory region '.text': 0x008B1000 (size: 0x0064A000)
+05/12/2026 14:38:41.379 Unloading plugins...
+05/12/2026 14:38:41.379 Loading plugin cleo/CLEO+.cleo
+05/12/2026 14:38:41.382 Loading plugin cleo/FileSystemOperations.cleo
+05/12/2026 14:38:41.384 Loading plugin cleo/IniFiles.cleo
+05/12/2026 14:38:41.386 Loading plugin cleo/IntOperations.cleo
+05/12/2026 14:38:41.387 Started on game of version: SA 1.0 us
+05/12/2026 14:38:41.388 Injecting MenuStatusNotifier...
+05/12/2026 14:38:41.388 Replacing call: 0x0057B9FD
+05/12/2026 14:38:41.388 Injecting DmaFix...
+05/12/2026 14:38:41.388 Replacing call: 0x0053E981
+05/12/2026 14:38:41.388 Injecting TextManager...
+05/12/2026 14:38:41.388 Injecting function at: 0x006A0050
+05/12/2026 14:38:41.388 Injecting SoundSystem...
+05/12/2026 14:38:41.388 Replacing call: 0x007487A8
+05/12/2026 14:38:41.388 Injecting CustomOpcodeSystem...
+05/12/2026 14:38:41.388 Injecting ScriptEngine...
+05/12/2026 14:38:41.388 Replacing call: 0x0046A21B
+05/12/2026 14:38:41.388 Replacing call: 0x0058D552
+05/12/2026 14:38:41.388 Replacing call: 0x0058FCE4
+05/12/2026 14:38:41.388 Replacing call: 0x0053BDD7
+05/12/2026 14:38:41.388 Replacing call: 0x005BA340
+05/12/2026 14:38:41.388 Replacing call: 0x005D4FD7
+05/12/2026 14:38:41.389 Replacing call: 0x005D18F0
+05/12/2026 14:38:41.389 Replacing call: 0x005D14D5
+05/12/2026 14:38:41.389 Injecting function at: 0x004667DB
+05/12/2026 14:38:41.626 Creating main window...
+05/12/2026 14:38:41.632 Found sound device 0: No sound
+05/12/2026 14:38:41.632 Found sound device 1 (default): Default
+05/12/2026 14:38:41.632 Found sound device 2: Altavoces (EShare Audio)
+05/12/2026 14:38:41.632 Found sound device 3 (default): Altavoces (Realtek(R) Audio)
+05/12/2026 14:38:41.632 On system found 4 devices, 4 enabled devices, assuming device to use: 3 (Altavoces (Realtek(R) Audio))
+05/12/2026 14:38:41.656 SoundSystem initialized
+05/12/2026 14:38:41.656 Floating-point audio supported!
+05/12/2026 14:38:41.656 Audio hardware acceleration disabled (no EAX)
+05/12/2026 14:39:02.395 Scripts exclusively initialized
+05/12/2026 14:39:02.400 Deleting dynamic fxts...
+05/12/2026 14:39:02.400 Cleaning up script data... 0 files, 0 libs, 0 file scans, 0 allocations...
+05/12/2026 14:39:02.400 Searching for cleo scripts
+05/12/2026 14:50:18.523 void __cdecl CLEO::OnSaveScmData(void)
+05/12/2026 14:50:18.523 Saving script engine state to the file ./cleo/cleo_saves/cs0.sav
+05/12/2026 14:50:18.527 Done. Saved 1024 cleo variables, 0 saved threads, 0 stopped threads
+05/12/2026 14:50:18.527 Unregistering all custom scripts
+05/12/2026 14:50:18.527 Reregistering all custom scripts
+05/12/2026 14:50:22.313 Closing SoundSystem...
+05/12/2026 14:50:22.313 Freeing BASS library
+05/12/2026 14:50:22.313 SoundSystem closed!
+05/12/2026 14:50:22.313 Deleting fxts...
+05/12/2026 14:50:22.313 Unloading scripts...
+05/12/2026 14:50:22.313 Log finished.
